@@ -1,1 +1,1 @@
-@apollo all rights reserved.
+apollo all rights reserved.
