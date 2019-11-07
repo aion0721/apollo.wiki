@@ -40,3 +40,7 @@ Welcome to the apollo wiki!
 * SNS画面
   * 受講者間でのコミュニケーション(質問、励まし合い)
   * いいね、通知等
+
+# 参考リンク
+* モックは以下です。
+[https://github.com/aion0721/apollo-mock/branches](https://github.com/aion0721/apollo-mock/branches)
